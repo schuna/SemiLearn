@@ -2,3 +2,8 @@ node_modules/
 test-results/
 playwright-report/
 artifacts/phase1/
+
+# Code Graph DB
+code_graph.db
+code_graph.db-wal
+code_graph.db-shm
